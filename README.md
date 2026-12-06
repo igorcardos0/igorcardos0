@@ -61,14 +61,14 @@ Full Stack Software Engineer turning manual workflows, spreadsheets, and WhatsAp
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=igorcardos0&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorcardos0&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=igorcardos0&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=igorcardos0&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=igorcardos0&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=igorcardos0&theme=github_dark" alt="Contribution Graph" width="100%" />
 </div>
 
 <br>
