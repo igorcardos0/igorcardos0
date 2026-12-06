@@ -1,87 +1,36 @@
-<div align="center">
+Full Stack Software Engineer · 🌎 Worldwide · Applied AI & Web Systems
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:7B2FF7&height=190&section=header&text=Igor%20Cardoso&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Engenheiro%20de%20Software%20%C2%B7%20IA%20aplicada%20e%20Full%20Stack&descSize=18&descAlignY=58" alt="Igor Cardoso" width="100%" />
+- TypeScript
+- React / Next.js
+- Node.js / NestJS
+- Python
+- PostgreSQL
+- Redis
+- Docker
+- AWS
+- AI Agents & RAG
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=7B2FF7&center=true&vCenter=true&width=640&height=40&lines=Agentes+aut%C3%B4nomos+com+acesso+a+ferramentas;RAG+sobre+base+interna+com+cita%C3%A7%C3%A3o+de+fonte;LLMs+dentro+de+produtos+reais;Do+processo+manual+ao+software" alt="Typing SVG" />
+### 🧠 About me
 
-<br>
+- 💻 Full Stack Software Engineer turning manual workflows, spreadsheets, and WhatsApp operations into scalable software and applied AI systems:
+  - **LUSA Brasil**: Built institutional and campaign web platforms, Pix payment tracking webhooks, and AI-driven operational automations.
+  - **V4 Company**: Engineered LLM automations, AI customer service flows on WhatsApp, and **Atlas**, an internal intelligence platform centralizing commercial, operational, and paid media data (Meta Ads, Google Ads).
+  - **ALPLATECH**: Founder & Full Stack Engineer delivering custom web applications, BI dashboards, and automated workflows for businesses.
+- 🎓 B.S. in Computer Science at UniMAX · Studying for AWS Certification.
+- 🌎 Open to remote Full Stack and Applied AI roles with international teams.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-s-cardoso/)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/igorcardos0)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.igordesouzacardoso@gmail.com)
+### 🛠️ What I build
 
-![Local](https://img.shields.io/badge/Indaiatuba%2C_SP-Brasil-009C3B?style=flat-square)
-![Foco](https://img.shields.io/badge/foco-IA_aplicada-7B2FF7?style=flat-square)
-![Visitas](https://komarev.com/ghpvc/?username=igorcardos0&style=flat-square&color=7B2FF7&label=visitas)
+- **Autonomous AI Agents**: Multi-step agents with tool calling and API integrations that execute real workflows beyond simple chat.
+- **Internal RAG Systems**: Document ingestion pipelines, embeddings, vector search, and source-cited answers over internal knowledge bases.
+- **Product-Embedded AI**: LLM features integrated directly into existing applications for triage, structured data extraction, and smart routing.
+- **Full Stack & Data Platforms**: High-converting web interfaces in Next.js backed by resilient NestJS/Python APIs, PostgreSQL, and real-time webhooks.
 
-</div>
+### 📫 Reach out
 
----
+- LinkedIn: [linkedin.com/in/igor-s-cardoso](https://www.linkedin.com/in/igor-s-cardoso/)
+- Portfolio: [igorcardos0.github.io](https://igorcardos0.github.io)
+- Dev.to: [dev.to/igorcardos0](https://dev.to/igorcardos0)
+- Email: [dev.igordesouzacardoso@gmail.com](mailto:dev.igordesouzacardoso@gmail.com)
 
-## 👋 Sobre
-
-Transformo processos que rodam em planilha, WhatsApp e trabalho manual em software, cada vez mais com IA dentro do fluxo.
-
-Sou engenheiro de software na **LUSA Brasil**, onde construo sistemas de IA aplicada e o full stack que os sustenta. Antes passei pela **V4 Company**, com automações com LLM, atendimento com IA no WhatsApp e plataformas internas de dados.
-
-Curso Ciência da Computação na UniMAX e estudo para a certificação AWS.
-
----
-
-## 🛠️ O que eu construo
-
-| Área | O que é |
-|:--|:--|
-| 🤖 **Agentes autônomos** | Agentes com acesso a ferramentas e APIs que executam tarefas em múltiplos passos, não só respondem perguntas. |
-| 🔎 **RAG sobre base interna** | Ingestão, embeddings, vector store e respostas com citação da fonte, para consultar em linguagem natural o que exigia abrir documento por documento. |
-| ✨ **IA dentro do produto** | Features de LLM nas aplicações que o time já usa, e automações com triagem, extração de dados e roteamento no meio do fluxo. |
-| 🧩 **Plataformas internas** | Como o Atlas, na V4, que centralizou dados de operação, comercial e mídia (Meta Ads, Google Ads, WhatsApp) que viviam em planilhas.. |
-
----
-
-## 🧰 Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,py,nodejs,nestjs,php,laravel,nextjs,react,postgres,supabase,redis,docker,linux,git,aws&perline=15" alt="Stack" />
-
-<br><br>
-
-![LLMs](https://img.shields.io/badge/LLMs-7B2FF7?style=flat-square)
-![Agentes](https://img.shields.io/badge/Agentes-7B2FF7?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-7B2FF7?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![REST](https://img.shields.io/badge/APIs_REST-0A0A0A?style=flat-square)
-![Webhooks](https://img.shields.io/badge/Webhooks-0A0A0A?style=flat-square)
-
-</div>
-
----
-
-## 📊 GitHub
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=igorcardos0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorcardos0&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens" width="100%" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Trajetória
-
-| Empresa | Papel | Período |
-|:--|:--|:--|
-| **LUSA Brasil** | Engenheiro de Software Full Stack · IA aplicada | jul 2026 — atual |
-| **V4 Company** | Engenheiro de Software Full Stack · automação com IA e dados | set 2025 — jun 2026 |
-| **ALPLATECH** | Engenheiro de Software Full Stack · sistemas sob medida | nov 2024 — set 2025 |
-| **Studio Games** | Técnico de TI e Automação · scripts em Python | jan 2024 — ago 2024 |
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:7B2FF7&height=100&section=footer" alt="" width="100%" />
+Building, automating, and shipping along the way. ☕
